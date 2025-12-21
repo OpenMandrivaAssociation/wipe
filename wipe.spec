@@ -16,6 +16,11 @@ Requires(post): update-alternatives
 Requires(postun): update-alternatives
 BuildRoot:      %{_tmppath}/%{name}-buildroot
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 Wipe is a tool that effectively degauses the surface of a hard
 disk, making it virtually impossible to retrieve the data that was
