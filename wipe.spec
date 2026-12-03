@@ -6,7 +6,7 @@ Release:        4
 Summary:        Secure file deletion utility 
 License:        GPLv2
 Group:          File tools
-URL:            https:://wipe.sourceforge.net/
+URL:            https://wipe.sourceforge.net/
 Source0:        https://downloads.sourceforge.net/%{name}/%{name}-%{version}.tar.bz2
 Source1:        https://downloads.sourceforge.net/%{name}/%{name}-%{version}.tar.bz2.sig
 #Patch0:         %{name}-rootbuildfix.patch
